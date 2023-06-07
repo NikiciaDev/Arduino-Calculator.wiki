@@ -18,3 +18,7 @@ Operator storageO[ELEMENT_COUNT_MAX];
 Vector<Number>* numbers = new Vector<Number>(storageN);
 Vector<Operator>* operators = new Vector<Operator>(storageO);
 ```
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+##
