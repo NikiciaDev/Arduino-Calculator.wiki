@@ -48,6 +48,11 @@ void setup() {
 ### Function: ```void loop()```
 
 ```cpp
+// Create a string to store the equation
+String equation = "";
+// Create a flag (wld = was last dot)
+bool wld = false;
+
 // This function is called repeatedly, as long as the Arduino is powered on.
 void loop() {
 
