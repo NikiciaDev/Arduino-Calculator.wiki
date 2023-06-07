@@ -3,7 +3,7 @@ Welcome to the Arduino-Calculator wiki!
 # Documentation
 ## Libraries
 ### [Vector Library](https://github.com/janelia-arduino/Vector)
-A sequence container similar to the C++ [std::vector](http://www.cplusplus.com/reference/vector/vector/), but instead of allocating memory dynamically, this container points to an external, statically allocated c style array. The maximum size is fixed at compile time, but the size can change by pushing and popping elements from the vector. Static memory allocation is used to avoid dynamic allocation problems on very small embedded processors.
+A sequence container similar to the C++ [std::vector](http://www.cplusplus.com/reference/vector/vector/), but instead of allocating memory dynamically, this container points to an external, statically allocated C style array. The maximum size is fixed at compile time, but the size can change by pushing and popping elements from the vector. Static memory allocation is used to avoid dynamic allocation problems on very small embedded processors.
 
 ```cpp
 // This code declares a constant named ELEMENT_COUNT_MAX with the value 10.
