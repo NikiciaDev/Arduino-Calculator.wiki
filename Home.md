@@ -23,3 +23,26 @@ Vector<Operator>* operators = new Vector<Operator>(storageO);
 
 ## Keypad library (https://github.com/Chris--A/Keypad):
 This library is used to digitally represent our Keypad and interact with it in ways such as getting pressed keys.
+
+```cpp
+// This code declares two constants, rows and cols, which represent the number of rows and columns on the keypad.
+const byte rows = 4;
+const byte cols = 4;
+
+// This code declares a 2D array named hexaKeys, which stores the characters that will be displayed on each key on the keypad.
+char hexaKeys[rows][cols] = {
+{'1','2','3','A'},
+{'4','5','6','B'},
+{'7','8','9','C'},
+{'*','0','#','D'}
+};
+
+// This code declares two arrays named rowPins and colPins, which store the Arduino pins that are connected to the rows and columns of the keypad.
+byte rowPins[rows] = {9, 8, 7, 6};
+byte colPins[cols] = {5, 4, 3, 2};
+
+// This code creates a Keypad object named pad.
+// The Keypad object is initialized with the hexaKeys array, the rowPins array, the colPins array, the rows constant, and the cols constant.
+Keypad pad = Keypad(makeKeymap(hexaKeys), rowPins, colPins, rows, cols);
+```
+The code above creates a Keypad object named pad. The Keypad object can be used to read input from a keypad. The keypad in this example has 4 rows and 4 columns, and each key on the keypad displays a different character. The Keypad object uses the rowPins and colPins arrays to determine which Arduino pins are connected to the rows and columns of the keypad. The Keypad object also uses the rows and cols constants to determine the size of the keypad.
