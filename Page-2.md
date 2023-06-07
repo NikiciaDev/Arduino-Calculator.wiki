@@ -1,8 +1,12 @@
 # Documentation:
 ## Location: [src/Caclculator.ino](src/Caclculator.ino)
 ### Function: ```char convertCharToValidChar(char& c)```
+
 ```cpp
 char convertCharToValidChar(char& c) {
+  // This function converts a character to a valid character.
+  // A valid character is a digit, a period, a plus sign, a minus sign, a star, a forward slash, or a caret.
+
   if(isDigit(c)) return c;
   switch(c) {
     default:
