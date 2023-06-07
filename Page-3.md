@@ -61,7 +61,7 @@ bool verifyEquationValidity(String& equation) {
 }
 ```
 
-### Function: Number solve(Vector<Number>& numbers, Vector<Operator>& operators)
+### Function: ```Number solve(Vector<Number>& numbers, Vector<Operator>& operators)```
 
 ```cpp
 // This function solves an equation represented by a list of numbers and operators.
