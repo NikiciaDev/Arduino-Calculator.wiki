@@ -60,3 +60,36 @@ bool verifyEquationValidity(String& equation) {
   return true;
 }
 ```
+
+### Function: Number solve(Vector<Number>& numbers, Vector<Operator>& operators)
+
+```cpp
+// This function solves an equation represented by a list of numbers and operators.
+Number solve(Vector<Number>& numbers, Vector<Operator>& operators) {
+  // Sort the operators by precedence.
+  for (int i = 0; i < operators.size(); i++) {
+    for (int j = i; j < operators.size(); j++) {
+      if (operators[i] > operators[j]) {
+        // Swap the operators.
+        Operator o = operators[i];
+        operators[i] = operators[j];
+        operators[j] = o;
+      }
+    }
+  }
+
+  // Iterate over the operators.
+  for (Operator o : operators) {
+    // Get the two numbers that will be operated on.
+    short nextDown = findNextNonUsedDown(numbers, o.position), nextUp = findNextNonUsedUp(numbers, o.position + 1);
+    Number n = o.operate(numbers[nextDown], numbers[nextUp]);
+
+    // Replace the two numbers with the result.
+    numbers[nextDown] = n;
+    numbers[nextUp].used = true;
+  }
+
+  // Return the result of the last operation.
+  return numbers[0];
+}
+```
