@@ -32,3 +32,15 @@ char convertCharToValidChar(char& c) {
   return c;
 }
 ```
+
+### Function: ```void setup()```
+The setup() function is called once, when the Arduino starts up. This function is used to initialize the Arduino and its components. In this example, the setup() function initializes the serial communication at 9600 baud rate. This means that the Arduino can communicate with other devices, such as a computer, at a rate of 9600 bits per second.
+
+```cpp
+void setup() {
+  // This function is called once, when the Arduino starts up.
+
+  // Initialize the serial communication at 9600 baud rate.
+  Serial.begin(9600);
+}
+```
