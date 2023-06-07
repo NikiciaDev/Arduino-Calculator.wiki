@@ -17,7 +17,9 @@ void extractNumbersAndOperators(const String& equation, Vector<Number>& numbers,
     if (s == equation.length() + 1 || (!mu::isDigit(c) && c != '.' && numberBuilder.number.length() != 0)) {
       numbers.push_back(numberBuilder.buildNumber(posInNum));
       numberBuilder.clear();
+
       if (s < equation.length()) {
+        // Create an Operator instance using the c variable and push it onto the operators vector,
         operators.push_back(Operator(c, Operator::evaluatePreference(c), posInOp));
         posInOp++;
       }
