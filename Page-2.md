@@ -56,59 +56,59 @@ bool wld = false;
 // This function is called repeatedly, as long as the Arduino is powered on.
 void loop() {
 
-// Get a character from the keypad.
-char c = pad.getKey();
+  // Get a character from the keypad.
+  char c = pad.getKey();
 
-// If the character is a 'D', and the previous character was a decimal point, then delete the last character from the equation.
-if(c == 'D' && wld) {
-equation.remove(equation.length() - 1);
-// Verify the validity of the equation.
-if(mu::verifyEquationValidity(equation)) {
-  // Extract the numbers and operators from the equation.
-  eu::extractNumbersAndOperators(equation, *numbers, *operators);
+  // If the character is a 'D', and the previous character was a decimal point, then delete the last character from the equation.
+  if(c == 'D' && wld) {
+  equation.remove(equation.length() - 1);
+  // Verify the validity of the equation.
+  if(mu::verifyEquationValidity(equation)) {
+    // Extract the numbers and operators from the equation.
+    eu::extractNumbersAndOperators(equation, *numbers, *operators);
 
-  // If there is only one number in the equation, then the equation is invalid.
-  if(numbers->size() == 1) {
-    goto Invalid;
+    // If there is only one number in the equation, then the equation is invalid.
+    if(numbers->size() == 1) {
+      goto Invalid;
+    }
+
+    // Solve the equation.
+    String result(mu::solve(*numbers, *operators).value, 5);
+
+    // Print the equation and the result.
+    Serial.print(equation + " = "); Serial.println(result);
+
+    // Clear the numbers and operators vectors.
+    numbers->clear();
+    operators->clear();
+
+    // Clear the equation string.
+    equation = "";
+  }else {
+    Invalid:
+    // The equation is invalid, so print an error message.
+    Serial.println("Equation not valid!");
+
+    // Clear the equation string.
+    equation = "";
   }
 
-  // Solve the equation.
-  String result(mu::solve(*numbers, *operators).value, 5);
+  // Set the skip flag to true so that the next character is not processed.
+  skip = true;
 
-  // Print the equation and the result.
-  Serial.print(equation + " = "); Serial.println(result);
+  // If the skip flag is false, then process the character.
+  if(!skip){
+    // Convert the character to a valid character.
+    char validChar = convertCharToValidChar(c);
+    // If the character is a valid character, then append it to the equation string.
+    if(validChar != 'E') {
+    equation += validChar;
 
-  // Clear the numbers and operators vectors.
-  numbers->clear();
-  operators->clear();
+    // Print the equation string.
+    Serial.println(equation);
 
-  // Clear the equation string.
-  equation = "";
-}
-else {
-  Invalid:
-  // The equation is invalid, so print an error message.
-  Serial.println("Equation not valid!");
-
-  // Clear the equation string.
-  equation = "";
-}
-
-// Set the skip flag to true so that the next character is not processed.
-skip = true;
-
-// If the skip flag is false, then process the character.
-if(!skip){
-// Convert the character to a valid character.
-char validChar = convertCharToValidChar(c);
-// If the character is a valid character, then append it to the equation string.
-if(validChar != 'E') {
-  equation += validChar;
-
-  // Print the equation string.
-  Serial.println(equation);
-
-  // Set the wld flag to true if the character is a decimal point.
-  wld = (c == '.');
+    // Set the wld flag to true if the character is a decimal point.
+    wld = (c == '.');
+  }
 }
 ```
