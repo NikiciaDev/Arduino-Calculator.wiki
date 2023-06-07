@@ -1,2 +1,2 @@
-### Documentation
+# Documentation
 ## Location: [src/MathUtil.cpp](src/MathUtil.cpp)
