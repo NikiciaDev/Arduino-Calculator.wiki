@@ -39,7 +39,6 @@ The setup() function is called once, when the Arduino starts up. This function i
 ```cpp
 // This function is called once, when the Arduino starts up.
 void setup() {
-
   // Initialize the serial communication at 9600 baud rate.
   Serial.begin(9600);
 }
@@ -55,7 +54,6 @@ bool wld = false;
 
 // This function is called repeatedly, as long as the Arduino is powered on.
 void loop() {
-
   // Get a character from the keypad.
   char c = pad.getKey();
 
