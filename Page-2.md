@@ -50,7 +50,7 @@ void setup() {
 ```cpp
 // Create a string to store the equation
 String equation = "";
-// Create a flag to keep track if the last charachter was a dot (wld = was last dot)
+// Create a flag to keep track if the last charachter was a dot (wld = was last dot).
 bool wld = false;
 
 // This function is called repeatedly, as long as the Arduino is powered on.
