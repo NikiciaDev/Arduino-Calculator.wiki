@@ -21,4 +21,5 @@ Vector<Operator>* operators = new Vector<Operator>(storageO);
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
-##
+## Keypad library (https://github.com/Chris--A/Keypad):
+This library is used to digitally represent our Keypad and interact with it in ways such as getting pressed keys.
