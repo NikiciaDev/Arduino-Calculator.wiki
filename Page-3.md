@@ -66,7 +66,7 @@ bool verifyEquationValidity(String& equation) {
 ```cpp
 // This function solves an equation represented by a list of numbers and operators.
 Number solve(Vector<Number>& numbers, Vector<Operator>& operators) {
-  // Sort the operators by precedence.
+  // Sort the operators by precedence/priority.
   for (int i = 0; i < operators.size(); i++) {
     for (int j = i; j < operators.size(); j++) {
       if (operators[i] > operators[j]) {
@@ -84,12 +84,13 @@ Number solve(Vector<Number>& numbers, Vector<Operator>& operators) {
     short nextDown = findNextNonUsedDown(numbers, o.position), nextUp = findNextNonUsedUp(numbers, o.position + 1);
     Number n = o.operate(numbers[nextDown], numbers[nextUp]);
 
-    // Replace the two numbers with the result.
+    // Replace the left number with the result.
     numbers[nextDown] = n;
+    // Set the right numbers used flag to true.
     numbers[nextUp].used = true;
   }
 
-  // Return the result of the last operation.
+  // Return the result.
   return numbers[0];
 }
 ```
