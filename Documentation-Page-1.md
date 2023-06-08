@@ -1,5 +1,5 @@
 # Documentation
-## Location: [src/Caclculator.ino](src/Caclculator.ino)
+## Location: [src/Caclculator.ino](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/Caclculator.ino)
 ### Function: ```char convertCharToValidChar(char& c)```
 
 ```cpp
