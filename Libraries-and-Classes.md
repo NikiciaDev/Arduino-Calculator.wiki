@@ -147,3 +147,4 @@ bool Operator::operator > (const Operator& _operator) {
 	return this->preference < _operator.preference;
 }
 ```
+[Next Page](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Documentation-Page-1)
