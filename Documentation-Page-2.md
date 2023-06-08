@@ -1,6 +1,6 @@
 # Documentation
 ## Location: [src/MathUtil.cpp](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/MathUtil.cpp)
-### Function ```bool verifyEquationValidity(String& equation)```
+### Function: ```bool verifyEquationValidity(String& equation)```
 
 ```cpp
 // This function verifies the validity of an equation.
