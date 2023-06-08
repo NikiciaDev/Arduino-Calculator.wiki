@@ -47,7 +47,7 @@ void setup() {
 ### Function: ```void loop()```
 
 ```cpp
-// Create a string to store the equation
+// Create a string to store the equation.
 String equation = "";
 // Create a flag to keep track if the last charachter was a dot (wld = was last dot).
 bool wld = false;
