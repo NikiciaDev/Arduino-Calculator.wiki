@@ -50,14 +50,15 @@ The code above creates a Keypad object named pad. The Keypad object can be used 
 
 ## Classes
 # [Number](src/Number.cpp)
+This class is used to represent a number out the equation.
 
 ```cpp
 #include "Number.h"
 
 Number::Number() {
-	value = -1;
-	position = -1;
-	used = false;
+	value = -1; // Double representation of the number stored.
+	position = -1; // Position in the Equation.
+	used = false; // Gets set to true when its used by the [solve()](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Page-3#function-number-solvevectornumber-numbers-vectoroperator-operators) function.
 }
 
 Number::Number(double value, short position) : value(value), position(position), used(false) {}
