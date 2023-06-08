@@ -110,3 +110,4 @@ void loop() {
   }
 }
 ```
+[Next Page](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Documentation-Page-2)
