@@ -49,7 +49,7 @@ Keypad pad = Keypad(makeKeymap(hexaKeys), rowPins, colPins, rows, cols);
 The code above creates a Keypad object named pad. The Keypad object can be used to read input from a keypad. The keypad in this case has 4 rows and 4 columns, and each key on the keypad displays a different character. The Keypad object uses the rowPins and colPins arrays to determine which Arduino pins are connected to the rows and columns of the keypad. The Keypad object also uses the rows and cols constants to determine the size of the keypad.
 
 ## Classes
-### [Number](src/Number.cpp)
+### [Number](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/Number.cpp)
 This class is used to represent a number out the equation.
 
 ```cpp
@@ -64,7 +64,7 @@ Number::Number() {
 Number::Number(double value, short position) : value(value), position(position), used(false) {}
 ```
 
-### [Operator](src/Operator.cpp)
+### [Operator](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/Operator.cpp)
 This class is used to represent an Operator out the equation.
 
 ```cpp
