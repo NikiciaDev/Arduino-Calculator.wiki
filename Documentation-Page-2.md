@@ -94,3 +94,4 @@ Number solve(Vector<Number>& numbers, Vector<Operator>& operators) {
   return numbers[0];
 }
 ```
+[Next Page](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Documentation-Page-3)
