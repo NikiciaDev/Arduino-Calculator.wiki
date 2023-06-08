@@ -1,5 +1,5 @@
 # Documentation
-## Location: [src/MathUtil.cpp](src/MathUtil.cpp)
+## Location: [src/MathUtil.cpp](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/MathUtil.cpp)
 ### Function ```bool verifyEquationValidity(String& equation)```
 
 ```cpp
