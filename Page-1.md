@@ -71,9 +71,9 @@ This class is used to represent an Operator out the equation.
 #include "Operator.h"
 
 Operator::Operator() {
-	sign = -1;
-	preference = -1;
-	position = -1;
+	sign = -1; // The symbol of the operator.
+	preference = -1; // The preference of the operator (^ > * = / > + = -).
+	position = -1; // The position of the operator in the equation.
 }
 
 Operator::Operator(char sign, short preference, short position) : sign(sign), preference(preference), position(position) {}
@@ -129,11 +129,17 @@ Number Operator::operate(Number number1, Number number2) {
 	return numberOut;
 }
 
+// This function implements the < operator for use in code.
+// It is used to sort the extracted operators out the equation.
+// It is reversed to prevent having to reverse the sorted vector.
 bool Operator::operator < (const Operator& _operator) {
 	if (this->preference == _operator.preference) return this->position < _operator.position;
 	return this->preference > _operator.preference;
 }
 
+// This function implements the > operator for use in code.
+// It is used to sort the extracted operators out the equation.
+// It is reversed to prevent having to reverse the sorted vector.
 bool Operator::operator > (const Operator& _operator) {
 	if (this->preference == _operator.preference) return this->position > _operator.position;
 	return this->preference < _operator.preference;
