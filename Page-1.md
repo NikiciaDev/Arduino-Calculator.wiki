@@ -82,6 +82,7 @@ bool Operator::isValid(char sign) {
 	return sign == '+' || sign == '-' || sign == '*' || sign == '/' || sign == '^';
 }
 
+// Returns the preference of the given operator symbol.
 short Operator::evaluatePreference(char sign) {
 	switch (sign) {
 	default:
@@ -105,6 +106,7 @@ short Operator::evaluatePreference(char sign) {
 	}
 }
 
+// Uses the instances operator on two numbers and returns the result as a number instance.
 Number Operator::operate(Number number1, Number number2) {
 	Number numberOut;
 	numberOut.position = number1.position;
