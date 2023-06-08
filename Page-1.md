@@ -50,3 +50,15 @@ The code above creates a Keypad object named pad. The Keypad object can be used 
 
 ## Classes
 # [Number](src/Number.cpp)
+
+```cpp
+#include "Number.h"
+
+Number::Number() {
+	value = -1;
+	position = -1;
+	used = false;
+}
+
+Number::Number(double value, short position) : value(value), position(position), used(false) {}
+```
