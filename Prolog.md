@@ -3,4 +3,4 @@
 Everything in the code exept basic helper function meaning you require a basic understanding of programming to follow thru with the documentation.
 This is a school project.
 
-[Take me to the first page of the documentation!](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Documentation-Page-1)
+[Take me to the first page of the documentation!](https://github.com/NikiciaDev/Arduino-Calculator/wiki/Libraries-and-Classes)
