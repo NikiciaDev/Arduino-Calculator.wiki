@@ -1,5 +1,5 @@
 # Documentation
-## Location: [src/ExtractionUtil.cpp](src/ExtractionUtil.cpp)
+## Location: [src/ExtractionUtil.cpp](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/ExtractionUtil.cpp)
 ### Function: ```extractNumbersAndOperators(const String& equation, Vector<Number>& numbers, Vector<Operator>& operators)```
 
 ```cpp
