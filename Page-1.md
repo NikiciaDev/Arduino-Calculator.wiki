@@ -47,3 +47,6 @@ byte colPins[cols] = {5, 4, 3, 2};
 Keypad pad = Keypad(makeKeymap(hexaKeys), rowPins, colPins, rows, cols);
 ```
 The code above creates a Keypad object named pad. The Keypad object can be used to read input from a keypad. The keypad in this case has 4 rows and 4 columns, and each key on the keypad displays a different character. The Keypad object uses the rowPins and colPins arrays to determine which Arduino pins are connected to the rows and columns of the keypad. The Keypad object also uses the rows and cols constants to determine the size of the keypad.
+
+## Classes
+# [Number](src/Number.cpp)
