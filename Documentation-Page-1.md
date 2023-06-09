@@ -1,7 +1,6 @@
 # Documentation
 ## Location: [src/Caclculator.ino](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/Caclculator.ino)
 ### Function: ```char convertCharToValidChar(char& c)```
-
 This function converts a character to a valid character and returns it.
 
 ```cpp
@@ -46,6 +45,7 @@ void setup() {
 ```
 
 ### Function: ```void loop()```
+This function is the main loop of the programm.
 
 ```cpp
 // Create a string to store the equation.
