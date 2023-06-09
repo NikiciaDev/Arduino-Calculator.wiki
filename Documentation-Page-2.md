@@ -1,9 +1,9 @@
 # Documentation
 ## Location: [src/MathUtil.cpp](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/MathUtil.cpp)
 ### Function: ```bool verifyEquationValidity(String& equation)```
+This function verifies the validity of an equation.
 
 ```cpp
-// This function verifies the validity of an equation.
 // It returns false when not, otherwise true.
 bool verifyEquationValidity(String& equation) {
   // An equation is valid if it contains only digits, decimal points and operators.
