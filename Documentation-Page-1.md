@@ -45,7 +45,7 @@ void setup() {
 ```
 
 ### Function: ```void loop()```
-This function is the main loop of the programm.
+This function is the main loop of the program.
 
 ```cpp
 // Create a string to store the equation.
