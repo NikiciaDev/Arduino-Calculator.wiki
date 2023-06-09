@@ -62,9 +62,9 @@ bool verifyEquationValidity(String& equation) {
 ```
 
 ### Function: ```Number solve(Vector<Number>& numbers, Vector<Operator>& operators)```
+This function solves an equation represented by a list of numbers and operators.
 
 ```cpp
-// This function solves an equation represented by a list of numbers and operators.
 Number solve(Vector<Number>& numbers, Vector<Operator>& operators) {
   // Sort the operators by precedence/priority.
   for (int i = 0; i < operators.size(); i++) {
