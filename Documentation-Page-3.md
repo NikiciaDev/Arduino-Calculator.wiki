@@ -1,9 +1,9 @@
 # Documentation
 ## Location: [src/ExtractionUtil.cpp](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/ExtractionUtil.cpp)
 ### Function: ```extractNumbersAndOperators(const String& equation, Vector<Number>& numbers, Vector<Operator>& operators)```
+This function extracts the numbers and operators from an equation.
 
 ```cpp
-// This function extracts the numbers and operators from an equation.
 void extractNumbersAndOperators(const String& equation, Vector<Number>& numbers, Vector<Operator>& operators) {
   // Initialize the variables.
   short posInNum = 0, posInOp = 0;
