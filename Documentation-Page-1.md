@@ -2,8 +2,9 @@
 ## Location: [src/Caclculator.ino](https://github.com/NikiciaDev/Arduino-Calculator/blob/main/src/Caclculator.ino)
 ### Function: ```char convertCharToValidChar(char& c)```
 
+This function converts a character to a valid character and returns it.
+
 ```cpp
-// This function converts a character to a valid character and returns it.
 char convertCharToValidChar(char& c) {
   // A valid character is a digit, a period, a plus sign, a minus sign, a star, a forward slash, or a caret.
   if(isDigit(c)) return c;
