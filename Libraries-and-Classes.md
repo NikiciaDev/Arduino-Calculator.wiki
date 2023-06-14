@@ -1,5 +1,3 @@
-Welcome to the Arduino-Calculator wiki!
-
 # Documentation
 ## Libraries
 ### [Vector Library](https://github.com/janelia-arduino/Vector)
